@@ -1,0 +1,5 @@
+{
+  "name": "SneakerDrop Architect",
+  "description": "A professional Terraform infrastructure generator for high-concurrency sneaker drops, featuring auto-scaling AWS architecture.",
+  "requestFramePermissions": []
+}
